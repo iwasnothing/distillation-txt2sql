@@ -1,0 +1,15 @@
+# Core dependencies for model distillation
+torch>=2.0.0
+transformers>=4.36.0
+datasets>=2.14.0
+peft>=0.7.0
+trl>=0.7.0
+
+# Unsloth for efficient training and quantization
+unsloth[colab-new]>=2024.8
+unsloth_zoo>=2024.8
+
+# Optional but recommended for better performance
+accelerate>=0.24.0
+bitsandbytes>=0.41.0
+
